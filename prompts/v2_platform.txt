@@ -1,0 +1,1 @@
+Create content for [PLATFORM] with target duration [DURATION]. Generate three distinct hooks. Respect platform pacing. Avoid fake urgency, exaggerated claims and promises of virality or conversion. Use only approved facts: [FACTS].

@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CreatorFlow AI</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3ec;color:#26241f;font:15px/1.5 Arial}header{padding:30px 7%;border-bottom:1px solid #e2ddd2}.eyebrow{color:#917b5b;letter-spacing:.15em;font-size:11px;font-weight:bold}h1{font: bold 34px Georgia;margin:8px 0}header p{color:#706d65;max-width:700px}main{max-width:1100px;margin:28px auto;padding:0 18px;display:grid;grid-template-columns:350px 1fr;gap:20px}.card{background:#fffefa;border:1px solid #e4dfd4;border-radius:13px;padding:22px}h2,h3{font-family:Georgia}label{display:block;font-size:12px;font-weight:bold;margin:12px 0 5px}input,textarea,select{width:100%;padding:10px;border:1px solid #ddd6ca;border-radius:7px;background:white}textarea{min-height:70px}button{width:100%;padding:13px;margin-top:16px;background:#26241f;color:white;border:0;border-radius:7px;cursor:pointer}.tag{background:#eee8dc;color:#66543c;padding:5px 9px;border-radius:20px;font-size:11px}.part{padding:14px 0;border-bottom:1px solid #e4dfd4}.muted{font-size:13px;color:#716d64}.row{display:grid;grid-template-columns:75px 1fr;gap:10px;margin:12px 0}.time{font-size:12px;color:#917b5b;font-weight:bold}.error{color:#9b2929}@media(max-width:780px){main{grid-template-columns:1fr}}
+</style></head><body><header><div class="eyebrow">CREATORFLOW AI · CAMPAIGN STUDIO</div><h1>From brand brief to creator-ready content.</h1><p>Build hooks, a timed short-form script, visual directions and a seven-day rollout from one campaign brief.</p></header>
+<main><section class="card"><h2>Campaign brief</h2><form method="post">
+<label>Product / service *</label><input name="product" placeholder="e.g. CampusRide" required>
+<label>Target audience *</label><input name="audience" placeholder="e.g. university students" required>
+<label>Platform</label><select name="platform"><option>Instagram Reels</option><option>YouTube Shorts</option><option>TikTok</option></select>
+<label>Brand tone</label><input name="tone" value="Casual, witty and trustworthy">
+<label>Campaign objective</label><input name="objective" value="Build awareness and encourage sign-ups">
+<label>Verified product facts *</label><textarea name="facts" required placeholder="Only include facts approved by the brand."></textarea>
+<label>Restrictions / phrases to avoid</label><textarea name="restrictions" placeholder="e.g. Do not promise guaranteed savings."></textarea>
+<label>Call to action</label><input name="cta" value="Explore through the link in bio.">
+<button>Generate campaign kit</button></form><p class="muted">Use fictional or public data. Do not enter confidential or personal information.</p></section>
+<section class="card">{% if error %}<p class="error">{{error}}</p>{% elif result %}<span class="tag">DEMO MODE — deterministic sample, not live LLM output</span>
+<div class="part"><h3>01 · Hook options</h3><ol>{% for h in result[0] %}<li>{{h}}</li>{% endfor %}</ol></div>
+<div class="part"><h3>02 · Timed creator script</h3>{% for s in result[1] %}<div class="row"><div class="time">{{s[0]}}</div><div><b>Dialogue</b><br>{{s[1]}}<p class="muted"><b>Visual / B-roll:</b> {{s[2]}}</p></div></div>{% endfor %}</div>
+<div class="part"><h3>03 · Quality review checklist</h3><ul>{% for c in result[3] %}<li>{{c}}</li>{% endfor %}</ul><p class="muted">Human review is required; the checklist is not a factual or legal guarantee.</p></div>
+<div class="part"><h3>04 · Seven-day rollout</h3><ol>{% for d in result[2] %}<li><b>{{d[0]}} — {{d[1]}}:</b> {{d[2]}}</li>{% endfor %}</ol></div><button onclick="window.print()">Print / Save as PDF</button>
+{% else %}<p class="muted">Your campaign kit will appear here after you submit a brief.</p>{% endif %}</section></main></body></html>

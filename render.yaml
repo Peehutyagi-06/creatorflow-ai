@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: creatorflow-ai
+    runtime: python
+    buildCommand: pip install -r prototype/requirements.txt
+    startCommand: gunicorn --chdir prototype app:app

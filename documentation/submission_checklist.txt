@@ -1,0 +1,8 @@
+[ ] Match the report headings to the official 7-section Milestone 2 Guidelines PDF.
+[ ] Confirm the real second team member and contribution.
+[ ] Run the test cases and record genuine results.
+[ ] Capture prototype screenshots.
+[ ] Record a 90–150 second demo reel.
+[ ] Upload source folder to GitHub or Drive and test public access.
+[ ] Add prototype, repository and demo links to LMS form.
+[ ] Ensure numbers and prompt versions match the report and form.

@@ -1,0 +1,7 @@
+criterion,score_1,score_2,score_3,score_4
+Brief fidelity,Invents facts,Several unsupported details,Mostly faithful,Only supplied facts and flags unknowns
+Audience relevance,Not relevant,Weak fit,Good fit,Specific natural fit
+Platform fit,Wrong format,Some mismatch,Mostly suitable,Platform-native
+Brand voice,Off-brand,Inconsistent,Mostly aligned,Consistent
+Constraint compliance,Violates key restrictions,Multiple misses,Minor miss,All constraints respected
+Output completeness,Most sections missing,Some missing,Nearly complete,All requested assets present

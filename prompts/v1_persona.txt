@@ -1,0 +1,1 @@
+Act as a strategist writing for [CREATOR_PERSONA]. Audience: [AUDIENCE]. Brand voice: [TONE]. Use only [BRIEF]. Identify one audience tension and create three content angles. Label assumptions and do not invent statistics or benefits.

@@ -1,0 +1,1 @@
+Return exact sections: HOOKS (3), SCRIPT (timestamp and spoken dialogue), VISUAL_PLAN (timestamp, shot, B-roll, on-screen text), CTA, CONSTRAINT_CHECKLIST, CONTENT_CALENDAR (7 days). Keep dialogue separate from visual instructions. If facts are missing, write Needs brand confirmation.
